@@ -7,3 +7,6 @@ define( 'VVV_DASH_THEMES_TTL', 86400 );
 define( 'VVV_DASH_PLUGINS_TTL', 86400 );
 define( 'VVV_DASH_HOSTS_TTL', 86400 );
 ```
+
+You can purge the cache with these buttons in the dashboard
+![](https://raw.githubusercontent.com/topdown/VVV-Dashboard/develop/screenshots/purge-caches.png)
