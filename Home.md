@@ -1,4 +1,4 @@
-Welcome to the VVV-Dashboard wiki!
+**Welcome to the VVV-Dashboard documentation**
 
 The VVV-Dashboard has evolved into more of a toolbox for developing with WordPress than just a dashboard.
 So I am creating this wiki to add documentation to the various features it has.
