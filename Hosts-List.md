@@ -1,3 +1,4 @@
+![Host List](https://github.com/topdown/VVV-Dashboard/blob/develop/screenshots/host-list.png)
 The VVV Dashboard scans for WordPress installs.
 For it to work properly if you have custom paths you can try adding to the search paths in the setting of 
 `{VVV}/www/default/dashboard-custom.php`
