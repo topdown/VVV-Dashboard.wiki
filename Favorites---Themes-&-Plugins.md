@@ -1,7 +1,7 @@
 Favorites is a directory within the VVV Dashboard that allows you to specify a list of your favorite plugins and themes.
 
-What favorites does at this point is show a form, if you have a list, and displaces checkboxes for these favorite items.
-If you are in the Plugins interface of the host on the dashboard you can check boxes of the plugins  you want installed on that host.
+What favorites does at this point is show a form, if you have a list, and displays checkboxes for these favorite items.
+If you are in the Plugins interface of the host on the dashboard you can check boxes of the plugins you want installed on that host.
 
 **In the future:**
 * I plan to extend this to tools/libraries, etc....
