@@ -6,6 +6,7 @@ If you are in the Plugins interface of the host on the dashboard you can check b
 **In the future:**
 * I plan to extend this to tools/libraries, etc....
 * Adding favorite themes form to the host Themes interface.
+* Add arbitrary commands like `composer install` or `grunt` or `gulp`
 
 
 To setup a favorite list simply copy
