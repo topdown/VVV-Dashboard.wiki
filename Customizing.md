@@ -5,4 +5,6 @@ There is an example file here https://github.com/topdown/VVV-Dashboard/blob/deve
 
 All you have to do is make a copy  of it and name it `custom.css` and it will become active.
 
-Also see: https://github.com/topdown/VVV-Dashboard/wiki/Cache
+Also see: 
+* https://github.com/topdown/VVV-Dashboard/wiki/Cache
+* https://github.com/topdown/VVV-Dashboard/wiki/Hosts-List#settings
