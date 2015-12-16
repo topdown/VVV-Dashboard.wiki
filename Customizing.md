@@ -8,3 +8,4 @@ All you have to do is make a copy  of it and name it `custom.css` and it will be
 Also see: 
 * https://github.com/topdown/VVV-Dashboard/wiki/Cache
 * https://github.com/topdown/VVV-Dashboard/wiki/Hosts-List#settings
+* https://github.com/topdown/VVV-Dashboard/wiki/Themes-List#settings
